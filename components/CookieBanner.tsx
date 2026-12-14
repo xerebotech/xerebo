@@ -4,6 +4,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Cookie, X, Check } from 'lucide-react';
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 
 declare global {
     interface Window {
@@ -14,7 +15,11 @@ declare global {
 
 
 
+// Pages where the banner must never cover the text (e.g. the public crawler page).
+const HIDDEN_ON = ['/bot'];
+
 export default function CookieBanner() {
+    const pathname = usePathname();
     const [isVisible, setIsVisible] = useState(false);
 
     const updateConsent = (status: 'accepted' | 'declined') => {
@@ -68,6 +73,8 @@ export default function CookieBanner() {
         setIsVisible(false);
         updateConsent('declined');
     };
+
+    if (pathname && HIDDEN_ON.includes(pathname)) return null;
 
     return (
         <AnimatePresence>

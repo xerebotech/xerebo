@@ -17,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { path: '/contact', changeFrequency: 'monthly', priority: 0.8 },
         { path: '/privacy-policy', changeFrequency: 'yearly', priority: 0.3 },
         { path: '/terms-service', changeFrequency: 'yearly', priority: 0.3 },
+        { path: '/bot', changeFrequency: 'yearly', priority: 0.2 },
     ];
 
     return routes.map((route) => ({
