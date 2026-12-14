@@ -1,0 +1,57 @@
+/* Xerebot page. Ported from the approved Xerebot.html design; all rules are
+   scoped under .xb so they never leak into the rest of the site. */
+.xb{--bg:#ffffff;--ink:#0b0b0b;--muted:#555555;--line:#e7e7e7;--panel:#f7f7f7;--or:#FE7700;color-scheme:light;background:var(--bg);color:var(--ink);font:17px/1.6 var(--font-primary),"Space Grotesk",system-ui,sans-serif;overflow-x:clip}
+.xb *{box-sizing:border-box;min-width:0}
+.xb a{color:inherit;text-decoration:underline;text-decoration-color:var(--or);text-decoration-thickness:2px;text-underline-offset:3px}
+.xb code{font-family:var(--font-mono-xb),"JetBrains Mono",ui-monospace,monospace;font-size:.88em;overflow-wrap:anywhere}
+.xb .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+@media (prefers-reduced-motion:reduce){.xb *,.xb *::before,.xb *::after{animation:none!important;transition:none!important}}
+
+/* Hero */
+.xb .hero{background:#0b0b0b;color:#f4f4f4}
+.xb .top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;border-bottom:1px solid #222}
+.xb .mark{display:flex;align-items:center;gap:10px;font-weight:700;font-size:20px;letter-spacing:.04em}
+.xb .mark .logo-disc{display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:50%;background:#fff;flex:none}
+.xb .mark .logo-disc img{width:24px;height:24px;display:block}
+.xb .top a{font-size:15px;color:#cfcfcf}
+.xb .hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:56px 0 64px}
+.xb .eyebrow{font-size:14px;font-weight:600;color:var(--or);margin:0 0 18px}
+.xb h1{font-size:clamp(38px,6.4vw,62px);line-height:1.04;margin:0 0 22px;font-weight:700;letter-spacing:-.025em}
+.xb .lede{font-size:clamp(17px,2.2vw,20px);color:#bdbdbd;max-width:34em;margin:0}
+.xb .art{width:100%;height:auto;display:block}
+@media(max-width:820px){.xb .hgrid{grid-template-columns:1fr;gap:28px;padding:36px 0 44px}.xb .art{max-width:420px}}
+
+/* Facts */
+.xb .facts{border-bottom:1px solid var(--line)}
+.xb .fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.xb .fact{padding:28px 24px 28px 0}
+.xb .fact+.fact{padding-left:24px;border-left:1px solid var(--line)}
+.xb .fact b{display:block;font-size:clamp(24px,3.4vw,34px);line-height:1.1;font-weight:700;letter-spacing:-.02em}
+.xb .fact b i{font-style:normal;color:var(--or)}
+.xb .fact span{display:block;margin-top:8px;color:var(--muted);font-size:15px}
+@media(max-width:700px){.xb .fgrid{grid-template-columns:1fr}.xb .fact,.xb .fact+.fact{padding:20px 0;border-left:0}.xb .fact+.fact{border-top:1px solid var(--line)}}
+
+/* Rows */
+.xb .body{padding:12px 20px 24px}
+.xb .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px;padding:44px 0;border-bottom:1px solid var(--line)}
+.xb .row:last-child{border-bottom:0}
+.xb h2{font-size:clamp(24px,3vw,30px);line-height:1.15;margin:0;font-weight:700;letter-spacing:-.015em}
+.xb .row p{margin:0 0 14px;max-width:62ch}
+.xb .row p:last-child{margin-bottom:0}
+.xb .checks{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:12px}
+.xb .checks li{display:flex;gap:14px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:14px 16px}
+.xb .checks li::before{content:"";flex:none;width:10px;height:10px;margin-top:8px;background:var(--or);transform:rotate(45deg)}
+.xb .code{position:relative;background:#0b0b0b;color:#f4f4f4;border:1px solid #242424;border-radius:8px;padding:16px 18px;margin:0 0 14px;overflow-x:auto}
+.xb .code code{white-space:pre;font-size:14.5px;line-height:1.75;display:block;padding-right:64px}
+.xb .code .k{color:#FE7700}
+.xb .copy{position:absolute;top:10px;right:10px;font:500 13px var(--font-primary),"Space Grotesk",sans-serif;color:#f4f4f4;background:#1d1d1d;border:1px solid #333;border-radius:6px;padding:6px 10px;min-height:32px;cursor:pointer}
+.xb .copy:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+.xb .note{color:var(--muted);font-size:15px}
+.xb .mail{display:inline-block;font-size:clamp(20px,2.6vw,26px);font-weight:700;margin:0 0 12px}
+@media(max-width:780px){.xb .row{grid-template-columns:1fr;gap:16px;padding:32px 0}}
+
+/* Operator strip */
+.xb .op{background:#0b0b0b;color:#a6a6a6;font-size:15px}
+.xb .fwrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:28px 20px}
+.xb .op b{color:#f4f4f4;font-weight:600}
+.xb .op a{color:#f4f4f4}
