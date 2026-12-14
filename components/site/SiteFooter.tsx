@@ -74,8 +74,8 @@ export default function SiteFooter() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={17} className="text-orange" />
-                <a href="tel:+971509876543" className="hover:text-ink">
-                  +971 50 987 6543
+                <a href="tel:+971501722314" className="hover:text-ink">
+                  +971 501722314
                 </a>
               </li>
               <li className="flex items-center gap-3">
