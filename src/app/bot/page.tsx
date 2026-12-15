@@ -17,7 +17,7 @@ const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['400', '500'], variab
 export const metadata: Metadata = {
     title: 'Xerebot',
     description:
-        'If Xerebot shows up in your server logs, it was confirming that a link to one of our clients is still on your page. Here is exactly what it does, and how to control it.',
+        'If Xerebot shows up in your server logs, it was checking whether a page on your site links to one of our clients. Here is exactly what it does, and how to control it.',
     alternates: {
         canonical: 'https://www.xerebo.com/bot',
     },
@@ -102,8 +102,7 @@ export default function BotPage() {
                                 <p className="eyebrow">The link checker from Xerebo</p>
                                 <h1>Xerebot checks links. That’s all it does.</h1>
                                 <p className="lede">
-                                    If Xerebot shows up in your server logs, it was confirming that a link to one of our
-                                    clients is still on your page. Here is exactly what it does, and how to control it.
+                                    If Xerebot shows up in your server logs, it was checking whether a page on your site links to one of our clients. Here is exactly what it does, and how to control it.
                                 </p>
                             </div>
                             <Art />
@@ -139,7 +138,7 @@ export default function BotPage() {
                         <h2>One job: check the link</h2>
                         <div>
                             <p>
-                                Xerebot visits pages that are reported to link to a website we work for. It reads a small
+                                Xerebot visits websites that are reported to link to a website we work for. It reads a small
                                 number of pages on each site to find that link. It does not crawl the whole web.
                             </p>
                             <ul className="checks">
@@ -158,7 +157,7 @@ export default function BotPage() {
                     <div className="row" id="store">
                         <h2>What it stores</h2>
                         <div>
-                            <p>For each page it checks, Xerebot stores the page address, its title, the link details and the page status. Where it finds the link, it also stores up to 300 characters of the text around it, as proof of where the link was. If it does not find the link, it stores only the reason, in its own words, and no text from around the link.</p>
+                            <p>For each page it checks, Xerebot stores the page address, the final address if the page redirects, its title, the page status and the date of the check. It also stores any links on the page to websites we work for: the address, the link&apos;s own text, whether it is marked nofollow, sponsored or ugc, and where on the page it is. Where it finds the link it is looking for, it also stores up to 300 characters of the text around it, as proof of where the link was. If it does not find that link, it stores the reason, in its own words, and no text from around the link.</p>
                         </div>
                     </div>
 
@@ -179,7 +178,7 @@ export default function BotPage() {
                         <h2>How fast it crawls</h2>
                         <div>
                             <p>At most about one request per second to any single website, and usually far less.</p>
-                            <p>If a page fails to load, Xerebot tries again on a later day. It does not retry straight away.</p>
+                            <p>If an address fails to load, Xerebot tries it again on a later day. It does not retry straight away.</p>
                         </div>
                     </div>
 
