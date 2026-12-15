@@ -51,6 +51,7 @@ const SOCIALS = [
   { icon: Facebook, href: 'https://facebook.com/share/1BcH1VkvrW/', label: 'Facebook' },
 ];
 
+
 export default function SiteFooter() {
   return (
     <footer className="border-t border-[color:var(--hairline)] bg-white">
