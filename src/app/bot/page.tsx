@@ -158,7 +158,7 @@ export default function BotPage() {
                     <div className="row" id="store">
                         <h2>What it stores</h2>
                         <div>
-                            <p>For each page it checks, Xerebot stores the page address, the link details and the page status.</p>
+                            <p>For each page it checks, Xerebot stores the page address, its title, the link details and the page status. Where it finds the link, it also stores up to 300 characters of the text around it, as proof of where the link was. If it does not find the link, it stores only the reason, in its own words, and no text from around the link.</p>
                         </div>
                     </div>
 
