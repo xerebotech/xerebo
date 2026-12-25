@@ -157,7 +157,7 @@ export default function BotPage() {
                     <div className="row" id="store">
                         <h2>What it stores</h2>
                         <div>
-                            <p>For each page it checks, Xerebot stores the page address, the final address if the page redirects, its title, the page status and the date of the check. It also stores any links on the page to websites we work for: the address, the link&apos;s own text, whether it is marked nofollow, sponsored or ugc, and where on the page it is. If a link on the page leads to another website whose name contains the name of a website we work for, it stores the address of that link too, without visiting it. Where it finds the link it is looking for, it also stores up to 300 characters of the text around it, as proof of where the link was. If it does not find that link, it stores the reason, in its own words, and no text from around the link.</p>
+                            <p>For each page it checks, Xerebot stores the page address, the final address if the page redirects, its title, the page status and the date of the check. It also stores any links on the page to websites we work for: the address, the link&apos;s own text, whether it is marked nofollow, sponsored or ugc, and where on the page it is. If a link on the page leads to another website whose name contains the name of a website we work for, it stores the address of that link too, without following it. Where it finds the link it is looking for, it also stores up to 300 characters of the text around it, as proof of where the link was. If it does not find that link, it stores the reason, in its own words, and no text from around the link.</p>
                         </div>
                     </div>
 
